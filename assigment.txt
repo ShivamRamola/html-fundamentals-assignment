@@ -1,0 +1,171 @@
+Question 1: Personal Portfolio Website
+Create a personal portfolio website for a software developer using semantic HTML5 elements.
+
+Requirements:
+File Structure:
+
+Create index.html as the main page
+Include a favicon.ico file (you can use any small icon)
+Content Requirements:
+
+Header Section:
+
+Website title/logo
+Navigation menu with at least 4 links (Home, About, Projects, Contact)
+Use semantic navigation elements
+Main Content:
+
+Hero Section: Developer name, title, and brief tagline
+About Section:
+Professional photo with proper alt text
+Bio paragraph (3-4 sentences)
+Skills list using appropriate list elements
+Projects Section:
+At least 3 project entries
+Each project should have: title, description, technologies used (as a list)
+Include placeholder images with descriptive alt text
+Education Section:
+Academic qualifications in an ordered list
+Include degree, institution, and year
+Footer:
+
+Copyright information
+Social media links (use placeholder URLs)
+Technical Requirements:
+✅ Complete HTML5 boilerplate with all essential meta tags
+✅ Proper semantic HTML5 structure (<header>, <nav>, <main>, <section>, <article>, <aside>, <footer>)
+✅ Correct heading hierarchy (only one <h1>, proper <h2>, <h3> order)
+✅ All images must have descriptive alt text
+✅ Use appropriate list elements for skills and education
+✅ Include favicon link in the head
+✅ Use HTML entities where appropriate (copyright symbol, etc.)
+✅ Validate your HTML using W3C Markup Validator
+Accessibility Requirements:
+All images must have meaningful alt text
+Proper heading hierarchy maintained
+Links must have descriptive text (no "click here")
+Navigation should be properly labeled
+Question 2: Course Registration Form
+Create a comprehensive course registration form for an online learning platform.
+
+Requirements:
+File Name: registration.html
+
+Form Structure: Create a form with the following sections using <fieldset> and <legend> elements:
+
+Personal Information:
+
+Full Name (required)
+Email Address (required, with email validation)
+Phone Number (tel input type)
+Date of Birth (date input type)
+Profile Picture Upload (file input, accept only images)
+Academic Background:
+
+Current Education Level (dropdown with options: High School, Bachelor's, Master's, PhD)
+Field of Study (text input)
+Years of Experience in Programming (number input, min: 0, max: 20)
+Course Preferences:
+
+Preferred Learning Mode (radio buttons: Online, Offline, Hybrid)
+Course Categories (checkboxes: Web Development, Mobile App Development, Data Science, AI/ML, DevOps)
+Preferred Schedule (radio buttons: Weekdays, Weekends, Flexible)
+Additional Information:
+
+Programming Experience Level (range slider from 1-10)
+Special Requirements or Comments (textarea, 4 rows)
+Preferred Contact Method (radio buttons: Email, Phone, SMS)
+Terms and Conditions:
+
+Checkbox for "I agree to the Terms and Conditions" (required)
+Checkbox for "I want to receive newsletters and updates"
+Technical Requirements:
+✅ Complete HTML5 boilerplate
+✅ Form should use POST method and action="/submit-registration"
+✅ All form inputs must have proper labels (using for attribute)
+✅ Use appropriate HTML5 input types for validation
+✅ Include placeholder text where appropriate
+✅ Use required attribute for mandatory fields
+✅ Group related fields using <fieldset> and <legend>
+✅ Include Submit and Reset buttons
+✅ Use semantic HTML5 structure around the form
+Validation Requirements:
+Email field should validate email format
+Phone field should accept phone numbers
+Age should be restricted to reasonable range
+File upload should only accept image formats
+Required fields must be marked as required
+Question 3: Student Management Dashboard
+Create a student data table with advanced HTML table features.
+
+Requirements:
+File Name: students.html
+
+Table Structure: Create a comprehensive student information table with the following:
+
+Table Caption: "Computer Science Students - Batch 2024"
+
+Table Headers (use proper table structure):
+
+Student ID
+Student Name
+Course Details (should span 2 columns: Course Name, Credits)
+Contact Information (should span 2 columns: Email, Phone)
+Semester
+GPA
+Status
+Table Data (minimum 6 student records):
+
+Include realistic student data
+Use rowspan for students taking multiple courses
+Use colspan for summary rows
+Table Footer:
+
+Total number of students
+Average GPA
+Active vs Inactive student count
+Technical Requirements:
+✅ Complete HTML5 boilerplate with semantic structure
+✅ Use proper table elements: <table>, <caption>, <thead>, <tbody>, <tfoot>, <th>, <td>
+✅ Implement colspan and rowspan where specified
+✅ Use scope attribute for header cells where appropriate
+✅ Include a summary section after the table using semantic elements
+✅ Add proper accessibility features for the table
+Data Requirements:
+At least 6 student records
+Mix of different courses and semesters
+Realistic email addresses and phone numbers
+GPA values between 2.0-4.0
+Status should be either "Active" or "Inactive"
+🚀 Submission Guidelines
+GitHub Repository Setup:
+Create a New Repository:
+
+Repository name: html-fundamentals-assignment
+Make it public
+Repository Structure:
+
+html-fundamentals-assignment/
+├── question1/
+│   ├── index.html
+│   └── favicon.ico
+├── question2/
+│   └── registration.html
+├── question3/
+│   └── students.html
+└── screenshots/
+    ├── question1-screenshot.png
+    ├── question2-screenshot.png
+    └── question3-screenshot.png
+File Naming Conventions:
+Use lowercase filenames with hyphens for spaces
+HTML files should have .html extension
+Screenshots should be in PNG format
+No spaces in filenames
+Submission Format:
+Submit only the GitHub repository URL in this format:
+
+https://github.com/[your-username]/html-fundamentals-assignment
+Good luck with your assignment! 🚀
+
+Remember: Focus on writing clean, semantic, and accessible HTML code. Quality is more important than quantity.
